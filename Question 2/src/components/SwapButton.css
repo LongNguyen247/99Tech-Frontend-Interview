@@ -1,0 +1,31 @@
+.swap-direction-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin: -0.75rem auto;
+  position: relative;
+  z-index: 1;
+  border: 4px solid var(--surface-card);
+  border-radius: 12px;
+  background: linear-gradient(145deg, #6366f1, #8b5cf6);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(99, 102, 241, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.swap-direction-btn:hover:not(:disabled) {
+  transform: translateY(-1px) rotate(180deg);
+  box-shadow: 0 12px 28px rgba(99, 102, 241, 0.45);
+}
+
+.swap-direction-btn:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.swap-direction-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}

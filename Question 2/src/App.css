@@ -1,0 +1,64 @@
+.app {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.app__backdrop {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(99, 102, 241, 0.22), transparent 35%),
+    radial-gradient(circle at 85% 10%, rgba(139, 92, 246, 0.18), transparent 30%),
+    radial-gradient(circle at 50% 100%, rgba(59, 130, 246, 0.12), transparent 40%),
+    var(--surface-page);
+  z-index: -1;
+}
+
+.state-card {
+  width: min(100%, 440px);
+  padding: 2rem 1.5rem;
+  border-radius: 24px;
+  text-align: center;
+  background: var(--surface-card);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.state-card h1 {
+  margin: 0.75rem 0 0.35rem;
+  font-size: 1.25rem;
+}
+
+.state-card p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.state-card__hint {
+  margin-top: 0.75rem !important;
+  font-size: 0.875rem;
+}
+
+.state-card--error h1 {
+  color: #fecaca;
+}
+
+.state-card__spinner {
+  width: 36px;
+  height: 36px;
+  margin: 0 auto;
+  border: 3px solid rgba(255, 255, 255, 0.15);
+  border-top-color: #818cf8;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

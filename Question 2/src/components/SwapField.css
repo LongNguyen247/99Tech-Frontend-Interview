@@ -1,0 +1,40 @@
+.swap-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.swap-field__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.swap-field__label {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.swap-field__input {
+  width: 100%;
+  padding: 0.125rem 0;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 600;
+  line-height: 1.2;
+  outline: none;
+}
+
+.swap-field__input::placeholder {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.swap-field__input:disabled,
+.swap-field__input:read-only {
+  cursor: default;
+}
